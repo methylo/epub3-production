@@ -1,5 +1,9 @@
 # epub3-production
 
+> 책 〈클로드 스킬 가이드〉 — [예스24에서 보기](https://www.yes24.com/product/goods/199636519)
+>
+> 독자 단톡방 「AI 책쓰기: 집필의 기술」 — [카카오톡 오픈채팅 참여](https://open.kakao.com/o/ghqbvP0h)
+
 원고를 **EPUB 3**으로 변환하고 `epubcheck`로 검증하는 도구입니다.
 Markdown · Word · 한글(HWP/HWPX) · 텍스트 5종 입력을 하나의 EPUB 규격으로 맞춥니다.
 
