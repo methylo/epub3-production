@@ -181,3 +181,7 @@ git clone https://github.com/methylo/epub3-production.git ~/.claude/skills/epub3
 ## 라이선스
 
 MIT. 자세한 내용은 [LICENSE](LICENSE).
+
+---
+
+**다른 스킬 보기**: 홍작가가 배포한 스킬 전체 목록은 [github.com/methylo](https://github.com/methylo)에 있습니다.
